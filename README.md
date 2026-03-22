@@ -2,6 +2,8 @@
 
 > 🧩 This is a browser extension. Good read ;)
 
-See also [perplexity-nologin](https://github.com/thiagodp/perplexity-nologin)
+[Releases](https://github.com/thiagodp/abril/tags)
+
+See also: [perplexity-nologin](https://github.com/thiagodp/perplexity-nologin)
 
 [MIT](LICENSE) ©️ [Thiago Delgado Pinto](https://github.com/thiagodp)

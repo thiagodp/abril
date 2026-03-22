@@ -16,8 +16,8 @@ function remove() {
 
     const footer = document.querySelector( 'footer' );
     if ( footer ) {
-        footer.previousElementSibling.remove();
-        footer.nextElementSibling.remove();
+        footer.previousElementSibling?.remove();
+        footer.nextElementSibling?.remove();
         footer.remove();
     }
 
